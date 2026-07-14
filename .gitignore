@@ -1,0 +1,7 @@
+.venv/
+.idea/
+__pycache__/
+.matplotlib/
+*.py[cod]
+
+# 训练产物由脚本生成，可按展示需要决定是否纳入版本控制。
